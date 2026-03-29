@@ -72,7 +72,7 @@ spring.datasource.password=
 spring.jpa.hibernate.ddl-auto=update
 spring.jpa.show-sql=true
 spring.jpa.properties.hibernate.format_sql=true
-spring.jpa.database-platform=org.hibernate.dialect.MySQL8Dialect
+
 ```
 
 ---
@@ -134,16 +134,19 @@ http://localhost:8080/swagger-ui/index.html
 ## 📸 Résultats
 
 ![img.png](img.png)
+
 ![img_1.png](img_1.png)
+
 ![img_2.png](img_2.png)
+
 ![img_3.png](img_3.png)
+
 ![img_4.png](img_4.png)
+
 ![img_5.png](img_5.png)
+
 ![img_6.png](img_6.png)
-![img_7.png](img_7.png)
-![img_8.png](img_8.png)
-![img_9.png](img_9.png)
-![img_10.png](img_10.png)
+
 
 ---
 
